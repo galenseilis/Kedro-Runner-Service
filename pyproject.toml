@@ -3,7 +3,7 @@ name = "kedro-runner-service"
 version = "0.1.0"
 description = "Add your description here"
 authors = [
-    { name = "galenseilis", email = "galen.seilis@seilis.ca" }
+    { name = "galenseilis" }
 ]
 dependencies = [
     "fastapi>=0.112.0",
